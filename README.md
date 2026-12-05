@@ -2,7 +2,7 @@
 Author 3dArtTools Sebastian Beindorf
 
 Blender Addon download 
-blob:https://github.com/ba9f2bc5-c398-47b8-b479-9c106d0bebc7
+https://drive.google.com/file/d/19jqlPTdEd3Tv0oYWdN3PdbmSq3DST9gd/view?usp=drive_link
 
 ## English
 
