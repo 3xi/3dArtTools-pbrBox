@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "pbr_box"
+version = "1.0.0"
+name = "3dArtTools pbrBox"
+tagline = "Browse PBR materials, manage skins, pack UVs and bake textures"
+maintainer = "3dArtTools"
+type = "add-on"
+tags = ["Material", "UV", "Bake"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[build]
+paths = ["__init__.py", "README.md"]
