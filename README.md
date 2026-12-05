@@ -2,7 +2,7 @@
 Author 3dArtTools Sebastian Beindorf
 
 Blender Addon download 
-https://github.com/3xi/3dArtTools-pbrBox/blob/main/3dArtTools_pbrBox-1.0.0.zip
+blob:https://github.com/ba9f2bc5-c398-47b8-b479-9c106d0bebc7
 
 ## English
 
