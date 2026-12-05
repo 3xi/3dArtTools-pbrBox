@@ -1,7 +1,4 @@
-# 3dArtTools pbrBox
-
-# Author 3dArtTools
-# Blender Addon
+# 3dArtTools pbrBox Blender Addon
 
 ## English
 
