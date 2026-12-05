@@ -140,29 +140,7 @@ instead of overwriting an existing file. Temporary bake nodes are removed and
 the render engine and samples are restored. Additional operator options are
 available through `F9` after execution.
 
-### Build the package
-
-Run from the shared Blender project directory with Python 3.11 or newer:
-
-```powershell
-python build_all.py
-```
-
-The script builds and verifies the project add-ons in `dist`. Optionally,
-`python build_all.py --clean` removes listed obsolete archives and generated
-Python caches after successful verification.
-
-### Tests
-
-Run the smoke test in Blender from the shared project directory. If necessary,
-use the full path to the Blender executable:
-
-```powershell
-blender --background --factory-startup --python-exit-code 1 --python "3dArtTools pbrBox\tests\test_pbrbox.py"
-```
-
 ### License
-
 GPL-3.0-or-later
 
 ---
@@ -306,27 +284,5 @@ Dateien erhalten stattdessen einen nummerierten Nachfolger. Temporäre Bake-Node
 werden entfernt und Render-Engine sowie Samples wiederhergestellt. Weitere
 Operatoroptionen sind nach der Ausführung über `F9` erreichbar.
 
-## Paket bauen
-
-Im gemeinsamen Blender-Projektordner mit Python 3.11 oder neuer:
-
-```powershell
-python build_all.py
-```
-
-Das Skript baut und prüft die Projekt-Add-ons im Verzeichnis `dist`.
-Optional entfernt `python build_all.py --clean` nach erfolgreicher Prüfung
-aufgelistete veraltete Archive und generierte Python-Caches.
-
-## Tests
-
-Der Smoke-Test läuft in Blender. Den Befehl im gemeinsamen Projektordner
-ausführen; bei Bedarf den vollständigen Pfad zur Blender-EXE verwenden:
-
-```powershell
-blender --background --factory-startup --python-exit-code 1 --python "3dArtTools pbrBox\tests\test_pbrbox.py"
-```
-
 ## Lizenz
-
 GPL-3.0-or-later
