@@ -1,4 +1,5 @@
-<img width="1900" height="778" alt="Screenshot 2026-12-05 172137" src="https://github.com/user-attachments/assets/6d5b0e02-2616-4045-ab13-92e9cbdcc225" />
+<img width="1918" height="999" alt="Screenshot 2026-12-15 191010" src="https://github.com/user-attachments/assets/ba6dd9f2-259d-434c-a00c-41606a5641be" />
+
 # 3dArtTools pbrBox Blender Addon
 Author 3dArtTools Sebastian Beindorf
 
